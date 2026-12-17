@@ -7,3 +7,4 @@ workers_dev = true
 [[kv_namespaces]]
 binding = "KV"
 id = "12b44097ab6c408eb72c169e6b94af56"
+# x-test deploy
