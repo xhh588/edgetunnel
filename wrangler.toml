@@ -1,4 +1,4 @@
-name = "xhttp"
+name = "x-test"
 main = "_worker.js"
 compatibility_date = "2025-11-04"
 keep_vars = true
@@ -6,4 +6,4 @@ workers_dev = true
 
 [[kv_namespaces]]
 binding = "KV"
-id = "6151c081a60048a9acb5389041409bc5"
+id = "12b44097ab6c408eb72c169e6b94af56"
